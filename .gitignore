@@ -4,3 +4,7 @@ __pycache__/
 .pytest_cache/
 .venv/
 .env
+
+# Local Uvicorn runtime artifacts
+.uvicorn.pid
+uvicorn.*.log
